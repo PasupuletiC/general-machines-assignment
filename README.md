@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # General Machines Assessment Workspace
 
 This workspace is reserved for preparation and, once explicitly authorized, development of a browser-based AI application for the General Machines engineering assessment.
@@ -26,6 +25,3 @@ These folders are placeholders, not a commitment to a particular stack. There ar
 - Preserve the original AI conversation and raw session transcripts beginning with the preparation session. This README is not a transcript export; retain the original session and export it when available.
 
 After the assignment is authorized and its requirements are available, update this README with the actual project purpose, setup, run instructions, and verification steps.
-=======
-# general-machines-assignment
->>>>>>> 0c9df194c3c2dbdcd4c0e26fbf43ea57f7c88182
